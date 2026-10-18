@@ -2,8 +2,8 @@
 
 <div align="center">
 
-[![Deutsch](https://img.shields.io/badge/🇩🇪_Deutsch-24292f?style=for-the-badge)](#deutsch)
-[![English](https://img.shields.io/badge/🇬🇧_English-24292f?style=for-the-badge)](#english)
+[![Deutsch](https://img.shields.io/badge/🇩🇪_Deutsch-24292f?style=for-the-badge)](#user-content-deutsch)
+[![English](https://img.shields.io/badge/🇬🇧_English-24292f?style=for-the-badge)](#user-content-english)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 <br>
 
-[![Nach oben](https://img.shields.io/badge/⬆_Nach_oben-24292f?style=for-the-badge)](#top)
+[![Nach oben](https://img.shields.io/badge/⬆_Nach_oben-24292f?style=for-the-badge)](#user-content-top)
 
 </div>
 
@@ -31,6 +31,6 @@
 
 <br>
 
-[![Back to top](https://img.shields.io/badge/⬆_Back_to_top-24292f?style=for-the-badge)](#top)
+[![Back to top](https://img.shields.io/badge/⬆_Back_to_top-24292f?style=for-the-badge)](#user-content-top)
 
 </div>
