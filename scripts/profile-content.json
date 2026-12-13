@@ -1,0 +1,58 @@
+{
+  "de": {
+    "title": "Über mich",
+    "introduction": [
+      "Ich studiere Informationstechnik und Digitalisierung (B.Eng.) an der Technischen Hochschule Georg Agricola in Bochum.",
+      "Meine technischen Interessen liegen insbesondere in den Bereichen IT-Sicherheit, Netzwerktechnik, Scripting, Automatisierung, Firmwareentwicklung und Embedded Systems."
+    ],
+    "areas_title": "Aktuelle Schwerpunkte",
+    "areas": [
+      ["Cybersecurity:", "Penetration Testing, Schwachstellenanalyse und defensive Sicherheitsmaßnahmen."],
+      ["Netzwerktechnik:", "ISO/OSI-Referenzmodell, Netzwerkprotokolle, Netzwerkinfrastrukturen und Datenkommunikation."],
+      ["Scripting und Automatisierung:", "Entwicklung von Skripten und Werkzeugen zur Automatisierung technischer und sicherheitsbezogener Prozesse."],
+      ["Embedded Systems und Firmwareentwicklung:", "Mikrocontroller, Sensorik und Aktorik sowie hardwarenahe Programmierung mit C und C++."],
+      ["Systemadministration:", "Betriebssysteme, Systemkonfiguration, Benutzer- und Rechteverwaltung."]
+    ],
+    "focus_title": "Aktueller Fokus",
+    "focus": "Derzeit stehen mein Studium, die fachliche Vertiefung meiner technischen Schwerpunkte sowie das Sammeln praktischer Erfahrungen im beruflichen Kontext im Vordergrund.",
+    "stack_title": "Tech Stack",
+    "stack": [
+      ["Programmiersprachen", ["C++", "C", "Python", "SQL", "MATLAB"]],
+      ["Grafische Programmierung", ["G (LabVIEW)", "FUP (Siemens)"]],
+      ["Entwicklungswerkzeuge", ["CLion", "CMake", "PyCharm", "Qt Designer", "VS Code"]],
+      ["Versionsverwaltung", ["Git", "GitHub", "GitLab"]],
+      ["Automatisierung und Messtechnik", ["TIA Portal", "WinCC", "NI myDAQ"]],
+      ["Embedded Systems und Hardware", ["Espressif (ESP)", "Arduino", "Raspberry Pi"]],
+      ["Betriebssysteme", ["Linux", "Windows"]],
+      ["KI-gestützte Entwicklung", ["Codex"]]
+    ]
+  },
+  "en": {
+    "title": "About me",
+    "introduction": [
+      "I am studying Information Technology and Digitalisation (B.Eng.) at Technische Hochschule Georg Agricola in Bochum.",
+      "My technical interests lie particularly in IT security, networking, scripting, automation, firmware development and embedded systems."
+    ],
+    "areas_title": "Current Areas of Focus",
+    "areas": [
+      ["Cybersecurity:", "Penetration testing, vulnerability analysis and defensive security measures."],
+      ["Networking:", "The ISO/OSI reference model, network protocols, network infrastructures and data communication."],
+      ["Scripting and Automation:", "Development of scripts and tools to automate technical and security-related processes."],
+      ["Embedded Systems and Firmware Development:", "Microcontrollers, sensors and actuators, and low-level programming in C and C++."],
+      ["System Administration:", "Operating systems, system configuration, and user and permission management."]
+    ],
+    "focus_title": "Current Focus",
+    "focus": "My current priorities are my degree programme, deepening my technical expertise and gaining practical experience in a professional setting.",
+    "stack_title": "Tech Stack",
+    "stack": [
+      ["Programming Languages", ["C++", "C", "Python", "SQL", "MATLAB"]],
+      ["Graphical Programming", ["G (LabVIEW)", "FBD (Siemens)"]],
+      ["Development Tools", ["CLion", "CMake", "PyCharm", "Qt Designer", "VS Code"]],
+      ["Version Control", ["Git", "GitHub", "GitLab"]],
+      ["Automation and Measurement Technology", ["TIA Portal", "WinCC", "NI myDAQ"]],
+      ["Embedded Systems and Hardware", ["Espressif (ESP)", "Arduino", "Raspberry Pi"]],
+      ["Operating Systems", ["Linux", "Windows"]],
+      ["AI-assisted Development", ["Codex"]]
+    ]
+  }
+}

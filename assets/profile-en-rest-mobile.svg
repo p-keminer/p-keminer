@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" width="360" viewBox="0 1432.00 360 1153" height="1153">
+  <title id="title">Tech Stack</title>
+  <metadata>source-content-sha256:370537ceaf918a82477a00618f1eca746c566e8f678ac0329fec98982af454a4</metadata>
+  <rect width="360" fill="#010409" height="2585" />
+  <g data-role="heading">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.375s" calcMode="spline" keyTimes="0;0.825455;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="1472.00" font-size="28" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Tech Stack</text>
+    <line x1="20" y1="1493.00" x2="340" y2="1493.00" stroke="#30363d" stroke-width="1" />
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.460s" calcMode="spline" keyTimes="0;0.835616;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="1534.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Programming Languages</text>
+    <g class="code-pill" data-technology="C++">
+      <rect x="20.00" y="1567.00" width="46.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="1592.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">C++</text>
+    </g>
+    <g class="code-pill" data-technology="C">
+      <rect x="78.00" y="1567.00" width="26.00" height="35" rx="7" fill="#21262d" />
+      <text x="86.00" y="1592.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">C</text>
+    </g>
+    <g class="code-pill" data-technology="Python">
+      <rect x="116.00" y="1567.00" width="76.00" height="35" rx="7" fill="#21262d" />
+      <text x="124.00" y="1592.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Python</text>
+    </g>
+    <g class="code-pill" data-technology="SQL">
+      <rect x="204.00" y="1567.00" width="46.00" height="35" rx="7" fill="#21262d" />
+      <text x="212.00" y="1592.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">SQL</text>
+    </g>
+    <g class="code-pill" data-technology="MATLAB">
+      <rect x="20.00" y="1614.00" width="76.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="1639.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">MATLAB</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.545s" calcMode="spline" keyTimes="0;0.844660;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="1690.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Graphical Programming</text>
+    <g class="code-pill" data-technology="G (LabVIEW)">
+      <rect x="20.00" y="1723.00" width="126.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="1748.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">G (LabVIEW)</text>
+    </g>
+    <g class="code-pill" data-technology="FBD (Siemens)">
+      <rect x="158.00" y="1723.00" width="146.00" height="35" rx="7" fill="#21262d" />
+      <text x="166.00" y="1748.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">FBD (Siemens)</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.630s" calcMode="spline" keyTimes="0;0.852761;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="1799.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Development Tools</text>
+    <g class="code-pill" data-technology="CLion">
+      <rect x="20.00" y="1832.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="1857.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">CLion</text>
+    </g>
+    <g class="code-pill" data-technology="CMake">
+      <rect x="98.00" y="1832.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="106.00" y="1857.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">CMake</text>
+    </g>
+    <g class="code-pill" data-technology="PyCharm">
+      <rect x="176.00" y="1832.00" width="86.00" height="35" rx="7" fill="#21262d" />
+      <text x="184.00" y="1857.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">PyCharm</text>
+    </g>
+    <g class="code-pill" data-technology="Qt Designer">
+      <rect x="20.00" y="1879.00" width="126.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="1904.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Qt Designer</text>
+    </g>
+    <g class="code-pill" data-technology="VS Code">
+      <rect x="158.00" y="1879.00" width="86.00" height="35" rx="7" fill="#21262d" />
+      <text x="166.00" y="1904.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">VS Code</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.715s" calcMode="spline" keyTimes="0;0.860058;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="1955.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Version Control</text>
+    <g class="code-pill" data-technology="Git">
+      <rect x="20.00" y="1988.00" width="46.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2013.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Git</text>
+    </g>
+    <g class="code-pill" data-technology="GitHub">
+      <rect x="78.00" y="1988.00" width="76.00" height="35" rx="7" fill="#21262d" />
+      <text x="86.00" y="2013.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">GitHub</text>
+    </g>
+    <g class="code-pill" data-technology="GitLab">
+      <rect x="166.00" y="1988.00" width="76.00" height="35" rx="7" fill="#21262d" />
+      <text x="174.00" y="2013.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">GitLab</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="2064.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Automation and</text>
+    <text x="20.00" y="2093.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Measurement Technology</text>
+    <g class="code-pill" data-technology="TIA Portal">
+      <rect x="20.00" y="2126.00" width="116.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2151.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">TIA Portal</text>
+    </g>
+    <g class="code-pill" data-technology="WinCC">
+      <rect x="148.00" y="2126.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="156.00" y="2151.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">WinCC</text>
+    </g>
+    <g class="code-pill" data-technology="NI myDAQ">
+      <rect x="226.00" y="2126.00" width="96.00" height="35" rx="7" fill="#21262d" />
+      <text x="234.00" y="2151.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">NI myDAQ</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="2202.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Embedded Systems and</text>
+    <text x="20.00" y="2231.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Hardware</text>
+    <g class="code-pill" data-technology="Espressif (ESP)">
+      <rect x="20.00" y="2264.00" width="166.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2289.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Espressif (ESP)</text>
+    </g>
+    <g class="code-pill" data-technology="Arduino">
+      <rect x="198.00" y="2264.00" width="86.00" height="35" rx="7" fill="#21262d" />
+      <text x="206.00" y="2289.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Arduino</text>
+    </g>
+    <g class="code-pill" data-technology="Raspberry Pi">
+      <rect x="20.00" y="2311.00" width="136.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2336.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Raspberry Pi</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="2387.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Operating Systems</text>
+    <g class="code-pill" data-technology="Linux">
+      <rect x="20.00" y="2420.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2445.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Linux</text>
+    </g>
+    <g class="code-pill" data-technology="Windows">
+      <rect x="98.00" y="2420.00" width="86.00" height="35" rx="7" fill="#21262d" />
+      <text x="106.00" y="2445.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Windows</text>
+    </g>
+  </g>
+  <g data-role="stack-category">
+    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
+    <text x="20.00" y="2496.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">AI-assisted Development</text>
+    <g class="code-pill" data-technology="Codex">
+      <rect x="20.00" y="2529.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2554.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Codex</text>
+    </g>
+  </g>
+</svg>
