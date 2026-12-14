@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="de" width="1200" viewBox="0 0.00 1200 1864" height="1864">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="de" width="1200" viewBox="0 0.00 1200 1752" height="1752">
   <title id="title">Über mich · Tech Stack</title>
-  <metadata>source-content-sha256:92a0a88b69ce7a822d0eccbf6407b76dc0aadd8dcfa7fe2283e1a1920b1cb264</metadata>
-  <rect width="1200" fill="#010409" height="1864" />
+  <metadata>source-content-sha256:2c0e1b7fa1499b59dbe6cb9927569d2c207664300f731584cd58281343afe03b</metadata>
+  <rect width="1200" fill="#010409" height="1752" />
   <g data-role="heading">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="0.440s" calcMode="spline" keyTimes="0;0.454545;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
     <text x="64.00" y="62.00" font-size="38" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Über mich</text>
@@ -162,7 +162,7 @@
   </g>
   <g data-role="stack-category">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="64.00" y="1436.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Mikrocontroller-Plattformen</text>
+    <text x="64.00" y="1436.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Embedded Systems und Hardware</text>
     <g class="code-pill" data-technology="Espressif (ESP)">
       <rect x="64.00" y="1469.00" width="154.75" height="31" rx="7" fill="#21262d" />
       <text x="72.00" y="1492.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Espressif (ESP)</text>
@@ -171,33 +171,29 @@
       <rect x="232.75" y="1469.00" width="80.75" height="31" rx="7" fill="#21262d" />
       <text x="240.75" y="1492.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Arduino</text>
     </g>
-  </g>
-  <g data-role="stack-category">
-    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="64.00" y="1548.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Einplatinencomputer</text>
     <g class="code-pill" data-technology="Raspberry Pi">
-      <rect x="64.00" y="1581.00" width="127.00" height="31" rx="7" fill="#21262d" />
-      <text x="72.00" y="1604.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Raspberry Pi</text>
+      <rect x="327.50" y="1469.00" width="127.00" height="31" rx="7" fill="#21262d" />
+      <text x="335.50" y="1492.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Raspberry Pi</text>
     </g>
   </g>
   <g data-role="stack-category">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="64.00" y="1660.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Betriebssysteme</text>
+    <text x="64.00" y="1548.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Betriebssysteme</text>
     <g class="code-pill" data-technology="Linux">
-      <rect x="64.00" y="1693.00" width="62.25" height="31" rx="7" fill="#21262d" />
-      <text x="72.00" y="1716.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Linux</text>
+      <rect x="64.00" y="1581.00" width="62.25" height="31" rx="7" fill="#21262d" />
+      <text x="72.00" y="1604.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Linux</text>
     </g>
     <g class="code-pill" data-technology="Windows">
-      <rect x="140.25" y="1693.00" width="80.75" height="31" rx="7" fill="#21262d" />
-      <text x="148.25" y="1716.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Windows</text>
+      <rect x="140.25" y="1581.00" width="80.75" height="31" rx="7" fill="#21262d" />
+      <text x="148.25" y="1604.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Windows</text>
     </g>
   </g>
   <g data-role="stack-category">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="64.00" y="1772.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">KI-gestützte Entwicklung</text>
+    <text x="64.00" y="1660.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">KI-gestützte Entwicklung</text>
     <g class="code-pill" data-technology="Codex">
-      <rect x="64.00" y="1805.00" width="62.25" height="31" rx="7" fill="#21262d" />
-      <text x="72.00" y="1828.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Codex</text>
+      <rect x="64.00" y="1693.00" width="62.25" height="31" rx="7" fill="#21262d" />
+      <text x="72.00" y="1716.00" font-size="17" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Codex</text>
     </g>
   </g>
 </svg>

@@ -22,8 +22,7 @@
       ["Entwicklungswerkzeuge", ["CLion", "CMake", "PyCharm", "Qt Designer", "VS Code"]],
       ["Versionsverwaltung", ["Git", "GitHub", "GitLab"]],
       ["Automatisierung und Messtechnik", ["TIA Portal", "WinCC", "NI myDAQ"]],
-      ["Mikrocontroller-Plattformen", ["Espressif (ESP)", "Arduino"]],
-      ["Einplatinencomputer", ["Raspberry Pi"]],
+      ["Embedded Systems und Hardware", ["Espressif (ESP)", "Arduino", "Raspberry Pi"]],
       ["Betriebssysteme", ["Linux", "Windows"]],
       ["KI-gestützte Entwicklung", ["Codex"]]
     ]
@@ -51,8 +50,7 @@
       ["Development Tools", ["CLion", "CMake", "PyCharm", "Qt Designer", "VS Code"]],
       ["Version Control", ["Git", "GitHub", "GitLab"]],
       ["Automation and Measurement Technology", ["TIA Portal", "WinCC", "NI myDAQ"]],
-      ["Microcontroller Platforms", ["Espressif (ESP)", "Arduino"]],
-      ["Single-Board Computers", ["Raspberry Pi"]],
+      ["Embedded Systems and Hardware", ["Espressif (ESP)", "Arduino", "Raspberry Pi"]],
       ["Operating Systems", ["Linux", "Windows"]],
       ["AI-assisted Development", ["Codex"]]
     ]

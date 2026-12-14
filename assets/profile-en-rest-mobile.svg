@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" width="360" viewBox="0 1463.00 360 1186" height="1186">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" width="360" viewBox="0 1463.00 360 1153" height="1153">
   <title id="title">Tech Stack</title>
-  <metadata>source-content-sha256:92a0a88b69ce7a822d0eccbf6407b76dc0aadd8dcfa7fe2283e1a1920b1cb264</metadata>
-  <rect width="360" fill="#010409" height="2649" />
+  <metadata>source-content-sha256:2c0e1b7fa1499b59dbe6cb9927569d2c207664300f731584cd58281343afe03b</metadata>
+  <rect width="360" fill="#010409" height="2616" />
   <g data-role="heading">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.375s" calcMode="spline" keyTimes="0;0.825455;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
     <text x="20.00" y="1503.00" font-size="28" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Tech Stack</text>
@@ -102,42 +102,39 @@
   </g>
   <g data-role="stack-category">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="2233.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Microcontroller Platforms</text>
+    <text x="20.00" y="2233.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Embedded Systems and</text>
+    <text x="20.00" y="2262.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Hardware</text>
     <g class="code-pill" data-technology="Espressif (ESP)">
-      <rect x="20.00" y="2266.00" width="166.00" height="35" rx="7" fill="#21262d" />
-      <text x="28.00" y="2291.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Espressif (ESP)</text>
+      <rect x="20.00" y="2295.00" width="166.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2320.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Espressif (ESP)</text>
     </g>
     <g class="code-pill" data-technology="Arduino">
-      <rect x="198.00" y="2266.00" width="86.00" height="35" rx="7" fill="#21262d" />
-      <text x="206.00" y="2291.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Arduino</text>
+      <rect x="198.00" y="2295.00" width="86.00" height="35" rx="7" fill="#21262d" />
+      <text x="206.00" y="2320.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Arduino</text>
     </g>
-  </g>
-  <g data-role="stack-category">
-    <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="2342.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Single-Board Computers</text>
     <g class="code-pill" data-technology="Raspberry Pi">
-      <rect x="20.00" y="2375.00" width="136.00" height="35" rx="7" fill="#21262d" />
-      <text x="28.00" y="2400.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Raspberry Pi</text>
+      <rect x="20.00" y="2342.00" width="136.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2367.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Raspberry Pi</text>
     </g>
   </g>
   <g data-role="stack-category">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="2451.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Operating Systems</text>
+    <text x="20.00" y="2418.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Operating Systems</text>
     <g class="code-pill" data-technology="Linux">
-      <rect x="20.00" y="2484.00" width="66.00" height="35" rx="7" fill="#21262d" />
-      <text x="28.00" y="2509.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Linux</text>
+      <rect x="20.00" y="2451.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2476.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Linux</text>
     </g>
     <g class="code-pill" data-technology="Windows">
-      <rect x="98.00" y="2484.00" width="86.00" height="35" rx="7" fill="#21262d" />
-      <text x="106.00" y="2509.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Windows</text>
+      <rect x="98.00" y="2451.00" width="86.00" height="35" rx="7" fill="#21262d" />
+      <text x="106.00" y="2476.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Windows</text>
     </g>
   </g>
   <g data-role="stack-category">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.800s" calcMode="spline" keyTimes="0;0.866667;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="2560.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">AI-assisted Development</text>
+    <text x="20.00" y="2527.00" font-size="22" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">AI-assisted Development</text>
     <g class="code-pill" data-technology="Codex">
-      <rect x="20.00" y="2593.00" width="66.00" height="35" rx="7" fill="#21262d" />
-      <text x="28.00" y="2618.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Codex</text>
+      <rect x="20.00" y="2560.00" width="66.00" height="35" rx="7" fill="#21262d" />
+      <text x="28.00" y="2585.00" font-size="18" font-weight="500" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#f0f6fc" xml:space="preserve">Codex</text>
     </g>
   </g>
 </svg>

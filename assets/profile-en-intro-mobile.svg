@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" width="360" viewBox="0 0.00 360 1463" height="1463">
   <title id="title">About me · Tech Stack</title>
-  <metadata>source-content-sha256:92a0a88b69ce7a822d0eccbf6407b76dc0aadd8dcfa7fe2283e1a1920b1cb264</metadata>
-  <rect width="360" fill="#010409" height="2649" />
+  <metadata>source-content-sha256:2c0e1b7fa1499b59dbe6cb9927569d2c207664300f731584cd58281343afe03b</metadata>
+  <rect width="360" fill="#010409" height="2616" />
   <g data-role="heading">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="0.440s" calcMode="spline" keyTimes="0;0.454545;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
     <text x="20.00" y="42.00" font-size="30" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">About me</text>
