@@ -10,7 +10,7 @@
       ["Cybersecurity:", "Penetration Testing, Schwachstellenanalyse und defensive Sicherheitsmaßnahmen."],
       ["Netzwerktechnik:", "ISO/OSI-Referenzmodell, Netzwerkprotokolle, Netzwerkinfrastrukturen und Datenkommunikation."],
       ["Scripting und Automatisierung:", "Entwicklung von Skripten und Werkzeugen zur Automatisierung technischer und sicherheitsbezogener Prozesse."],
-      ["Embedded Systems und Firmwareentwicklung:", "Mikrocontroller, Sensorik und Aktorik sowie hardwarenahe Programmierung mit C und C++."],
+      ["Embedded Systems und Firmwareentwicklung:", "Mikrocontroller, Einplatinencomputer, Sensorik und Aktorik sowie hardwarenahe Programmierung mit C und C++."],
       ["Systemadministration:", "Betriebssysteme, Systemkonfiguration, Benutzer- und Rechteverwaltung."]
     ],
     "focus_title": "Aktueller Fokus",
@@ -22,7 +22,8 @@
       ["Entwicklungswerkzeuge", ["CLion", "CMake", "PyCharm", "Qt Designer", "VS Code"]],
       ["Versionsverwaltung", ["Git", "GitHub", "GitLab"]],
       ["Automatisierung und Messtechnik", ["TIA Portal", "WinCC", "NI myDAQ"]],
-      ["Embedded Systems und Hardware", ["Espressif (ESP)", "Arduino", "Raspberry Pi"]],
+      ["Mikrocontroller-Plattformen", ["Espressif (ESP)", "Arduino"]],
+      ["Einplatinencomputer", ["Raspberry Pi"]],
       ["Betriebssysteme", ["Linux", "Windows"]],
       ["KI-gestützte Entwicklung", ["Codex"]]
     ]
@@ -38,7 +39,7 @@
       ["Cybersecurity:", "Penetration testing, vulnerability analysis and defensive security measures."],
       ["Networking:", "The ISO/OSI reference model, network protocols, network infrastructures and data communication."],
       ["Scripting and Automation:", "Development of scripts and tools to automate technical and security-related processes."],
-      ["Embedded Systems and Firmware Development:", "Microcontrollers, sensors and actuators, and low-level programming in C and C++."],
+      ["Embedded Systems and Firmware Development:", "Microcontrollers, single-board computers, sensors and actuators, and low-level programming in C and C++."],
       ["System Administration:", "Operating systems, system configuration, and user and permission management."]
     ],
     "focus_title": "Current Focus",
@@ -50,7 +51,8 @@
       ["Development Tools", ["CLion", "CMake", "PyCharm", "Qt Designer", "VS Code"]],
       ["Version Control", ["Git", "GitHub", "GitLab"]],
       ["Automation and Measurement Technology", ["TIA Portal", "WinCC", "NI myDAQ"]],
-      ["Embedded Systems and Hardware", ["Espressif (ESP)", "Arduino", "Raspberry Pi"]],
+      ["Microcontroller Platforms", ["Espressif (ESP)", "Arduino"]],
+      ["Single-Board Computers", ["Raspberry Pi"]],
       ["Operating Systems", ["Linux", "Windows"]],
       ["AI-assisted Development", ["Codex"]]
     ]

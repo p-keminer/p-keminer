@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" width="360" viewBox="0 0.00 360 1432" height="1432">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" width="360" viewBox="0 0.00 360 1463" height="1463">
   <title id="title">About me · Tech Stack</title>
-  <metadata>source-content-sha256:370537ceaf918a82477a00618f1eca746c566e8f678ac0329fec98982af454a4</metadata>
-  <rect width="360" fill="#010409" height="2585" />
+  <metadata>source-content-sha256:92a0a88b69ce7a822d0eccbf6407b76dc0aadd8dcfa7fe2283e1a1920b1cb264</metadata>
+  <rect width="360" fill="#010409" height="2649" />
   <g data-role="heading">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="0.440s" calcMode="spline" keyTimes="0;0.454545;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
     <text x="20.00" y="42.00" font-size="30" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">About me</text>
@@ -57,29 +57,30 @@
     <text x="20.00" y="883.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">•</text>
     <text x="38.00" y="883.00" font-size="20" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Embedded Systems and</text>
     <text x="38.00" y="914.00" font-size="20" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Firmware Development:</text>
-    <text x="38.00" y="945.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">Microcontrollers, sensors and</text>
-    <text x="38.00" y="976.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">actuators, and low-level</text>
-    <text x="38.00" y="1007.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">programming in C and C++.</text>
+    <text x="38.00" y="945.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">Microcontrollers, single-board</text>
+    <text x="38.00" y="976.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">computers, sensors and</text>
+    <text x="38.00" y="1007.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">actuators, and low-level</text>
+    <text x="38.00" y="1038.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">programming in C and C++.</text>
   </g>
   <g data-role="focus-area">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.120s" calcMode="spline" keyTimes="0;0.785714;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="1055.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">•</text>
-    <text x="38.00" y="1055.00" font-size="20" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">System Administration:</text>
-    <text x="38.00" y="1086.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">Operating systems, system</text>
-    <text x="38.00" y="1117.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">configuration, and user and</text>
-    <text x="38.00" y="1148.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">permission management.</text>
+    <text x="20.00" y="1086.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">•</text>
+    <text x="38.00" y="1086.00" font-size="20" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">System Administration:</text>
+    <text x="38.00" y="1117.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">Operating systems, system</text>
+    <text x="38.00" y="1148.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">configuration, and user and</text>
+    <text x="38.00" y="1179.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">permission management.</text>
   </g>
   <g data-role="heading">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.205s" calcMode="spline" keyTimes="0;0.800830;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="1208.00" font-size="25" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Current Focus</text>
-    <line x1="20" y1="1229.00" x2="340" y2="1229.00" stroke="#30363d" stroke-width="1" />
+    <text x="20.00" y="1239.00" font-size="25" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Current Focus</text>
+    <line x1="20" y1="1260.00" x2="340" y2="1260.00" stroke="#30363d" stroke-width="1" />
   </g>
   <g data-role="paragraph">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.290s" calcMode="spline" keyTimes="0;0.813953;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
-    <text x="20.00" y="1270.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">My current priorities are my degree</text>
-    <text x="20.00" y="1301.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">programme, deepening my</text>
-    <text x="20.00" y="1332.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">technical expertise and gaining</text>
-    <text x="20.00" y="1363.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">practical experience in a</text>
-    <text x="20.00" y="1394.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">professional setting.</text>
+    <text x="20.00" y="1301.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">My current priorities are my degree</text>
+    <text x="20.00" y="1332.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">programme, deepening my</text>
+    <text x="20.00" y="1363.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">technical expertise and gaining</text>
+    <text x="20.00" y="1394.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">practical experience in a</text>
+    <text x="20.00" y="1425.00" font-size="20" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">professional setting.</text>
   </g>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="de" width="1200" viewBox="0 0.00 1200 763" height="763">
   <title id="title">Über mich · Tech Stack</title>
-  <metadata>source-content-sha256:370537ceaf918a82477a00618f1eca746c566e8f678ac0329fec98982af454a4</metadata>
-  <rect width="1200" fill="#010409" height="1752" />
+  <metadata>source-content-sha256:92a0a88b69ce7a822d0eccbf6407b76dc0aadd8dcfa7fe2283e1a1920b1cb264</metadata>
+  <rect width="1200" fill="#010409" height="1864" />
   <g data-role="heading">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="0.440s" calcMode="spline" keyTimes="0;0.454545;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
     <text x="64.00" y="62.00" font-size="38" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Über mich</text>
@@ -44,8 +44,8 @@
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.035s" calcMode="spline" keyTimes="0;0.768116;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
     <text x="64.00" y="499.00" font-size="17.5" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">•</text>
     <text x="82.00" y="499.00" font-size="17.5" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f0f6fc" xml:space="preserve">Embedded Systems und Firmwareentwicklung:</text>
-    <text x="464.74" y="499.00" font-size="17.5" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve"> Mikrocontroller, Sensorik und Aktorik sowie hardwarenahe Programmierung mit C</text>
-    <text x="82.00" y="532.00" font-size="17.5" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">und C++.</text>
+    <text x="464.74" y="499.00" font-size="17.5" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve"> Mikrocontroller, Einplatinencomputer, Sensorik und Aktorik sowie hardwarenahe</text>
+    <text x="82.00" y="532.00" font-size="17.5" font-weight="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#c9d1d9" xml:space="preserve">Programmierung mit C und C++.</text>
   </g>
   <g data-role="focus-area">
     <animate attributeName="opacity" values="0;0;1" begin="0s" dur="1.120s" calcMode="spline" keyTimes="0;0.785714;1" keySplines="0 0 1 1;0.22 1 0.36 1" fill="freeze" />
